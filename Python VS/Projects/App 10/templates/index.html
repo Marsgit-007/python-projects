@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<title>Super Geocoder</title>
+
+<head>
+    <link href="../static/main.css" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Super Geocoder</h1>
+        <h3 class=qwerty>Please upload your CSV file. The values containing addresses should be in a column named <i>address</i> or <i>Address</i></h3>
+        <form action={{url_for( "success" )}} method="POST" enctype = "multipart/form-data">
+                <input class="rounded" type="file" accept=".csv" name="file"> <br>
+                <button class="rounded a" type="submit">Submit</button>
+        </form>
+        <div class="table">
+            {{table | safe}}
+            {% include [btn] ignore missing %}
+        </div>
+        
+
+    </div>
+
+</body>
+
+</html>

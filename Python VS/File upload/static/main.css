@@ -1,0 +1,70 @@
+.container {
+    margin: 0 auto;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background-image: linear-gradient(to right, blue, purple);
+    text-align: center;
+}
+
+
+.rounded {
+    border: 1px solid #ccc;
+    -moz-border-radius: 10px;
+    -webkit-border-radius: 10px;
+    border-radius: 10px;
+    -moz-box-shadow: 2px 2px 3px #667;
+    -webkit-box-shadow: 2px 2px 3px #667;
+    box-shadow: 2px 2px 3px #667;
+    font-size: 15px;
+    padding: 9px 9px;
+    transition: all 0.2;
+    outline: 0;
+    margin: 2px;
+    color: rgb(255, 145, 0);
+    transition: all 0.2s ease-in-out;
+    width: 350px;
+    -webkit-appearance: none;
+}
+
+.message {
+    color: rgb(255, 166, 0);
+    font-size: 20px;
+}
+
+.qwerty {
+    color: white;
+}
+
+.a {
+    background-color: greenyellow;
+}
+
+input.rounded:focus {
+    border-color: #339933;
+}
+
+html,
+body {
+    height: 100%;
+    margin: 0%;
+}
+
+.container h1 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+    color: rgb(32, 228, 235);
+    -webkit-text-stroke-color: black;
+    -webkit-text-stroke-width: 1px;
+    margin: 40px;
+}
+
+.container p {
+    margin: 100px;
+    color: aqua;
+    font-size: larger;
+}
+
+.container form {
+    margin: 30px;
+}
